@@ -1,0 +1,99 @@
+/* Importa a fonte Open Sans do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+/* Reset básico para todos os elementos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+/* Estilos para o body */
+body {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: blueviolet;
+}
+
+/* Estilo do container principal */
+.container {
+    background: #000;
+    opacity: 0.8;
+    border-radius: 25px;
+    padding: 20px;
+    width: 95%;
+    max-width: 500px;
+}
+
+/* Estilo do campo de entrada */
+.input-city {
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 25px;
+    font-size: 20px;
+    background-color: #c2bdbd2b;
+    color: #fff;
+    width: calc(100% - 100px);
+}
+
+/* Estilo do botão de pesquisa */
+button {
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #c2bdbd2b;
+    cursor: pointer;
+    float: right;
+    display: flex;
+}
+
+/* Estilo da imagem dentro do botão */
+button img {
+    width: 20px;
+}
+
+/* Estilo da primeira caixa de informações */
+.box-info-1 {
+    margin-top: 30px;
+}
+
+/* Estilo do nome da cidade */
+.box-info-1 .city {
+    color: #fff;
+    font-size: 28px;
+    font-weight: 300;
+}
+
+/* Estilo da temperatura */
+.box-info-1 .temperature {
+    font-size: 20px;
+    color: #fff;
+    margin-top: 20px;
+}
+
+/* Estilo da segunda caixa de informações */
+.box-info-2 {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
+/* Estilo da descrição do tempo */
+.box-info-2 .weather {
+    color: #fff;
+    margin-left: 20px;
+    text-transform: capitalize;
+}
+
+/* Estilo da informação de umidade */
+.humidity {
+    color: #fff;
+    margin-top: 20px;
+    text-transform: capitalize;
+}

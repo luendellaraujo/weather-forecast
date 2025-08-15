@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Previsão do Tempo</title>
+</head>
+
+<body>
+    <!-- Container principal -->
+    <div class="container">
+
+         <!-- Campo de entrada para o nome da cidade -->
+        <input class="input-city" placeholder="Digite o nome da cidade">
+        
+         <!-- Botão de pesquisa com ícone SVG -->
+        <button onclick="clickButton()">
+            <img src="https://www.svgrepo.com/show/488200/find.svg" alt="search"> <!-- Ícone de lupa para busca -->
+        </button>
+
+        <!-- Primeira caixa de informações (cidade e temperatura) -->
+        <div class="box-info-1">
+            <h2 class="city">Tempo em </h2> <!-- Título que será completado com JavaScript -->
+
+            <p class="temperature"></p> <!-- Local onde a temperatura será exibida -->
+        </div>
+
+         <!-- Segunda caixa de informações (ícone e descrição do tempo) -->
+        <div class="box-info-2">
+            <img class="img-weather" src="https://openweathermap.org/img/wn/04n.png" alt="weather-icon"> <!-- Ícone do tempo -->
+            <p class="weather">Nublado</p> <!-- Descrição das condições climáticas -->
+        </div>
+
+        <!-- Informação de umidade -->
+        <p class="humidity">Umidade</p> <!-- Local onde a umidade será exibida -->
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
